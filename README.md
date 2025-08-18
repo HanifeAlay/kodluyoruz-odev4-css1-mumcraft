@@ -26,3 +26,12 @@ ChatGBT - Sadece arka plana görsek ekleme ve bulanıklaştırma da fikir ve yö
 Notlar:
 Tasarım tamamen benim çalışmam ve çabam sonucunda oluşmuştur.
 Derste görmediğimiz bazu ek özellikler eklenmiştir. Bu özellikler, araştırma yapılarak ve ChatGBT den destek alınarak uygulanmıştır.
+
+!! YAPILAN GÜNCELLEMELER !!
+    •	Navbar 3 sütuna bölünerek (col) yan yana menü eklendi.
+	•	Google Fonts (Merriweather) eklenerek italic yazı sorunu çözüldü.
+	•	Ürün kartlarına border, padding, margin eklenerek kutucuk görünümü sağlandı.
+	•	col-md-4 kullanılarak ürünler responsive 3 sütun halinde hizalandı.
+	•	meta viewport etiketindeki hata (shrink-tofit) düzeltilerek shrink-to-fit yapıldı.
+	•	İletişim sayfasına telefon, e-mail ve adres bilgileri eklendi.
+	•	Sayfa düzeni için container, row, col yapısı standart hale getirildi.
